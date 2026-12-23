@@ -20,7 +20,7 @@
 ---
 
 ## 🔥| 🌐 **Portfolio** | Responsive React portfolio showing my projects and skills | 
-## [Live_Link](https://mayurs-portfolio-ashen.vercel.app/) · [Git_Code](https://github.com/mayurthigale2002/Mayur-s-Portfolio) 
+## [Live_Link](https://mayurs-portfolio-ashen.vercel.app/) · [Git_Code](https://github.com/mayurthigale2002/portfolio) 
 
 ---
 
