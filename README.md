@@ -19,16 +19,11 @@
 
 ---
 
-## 🔥| 🌐 **Portfolio** | Responsive React portfolio showing my projects and skills | [Live](https://mayurs-portfolio-ashen.vercel.app/) · [Code](https://github.com/mayurthigale2002/Mayur-s-Portfolio) |
+## 🔥| 🌐 **Portfolio** | Responsive React portfolio showing my projects and skills | 
+## [Live](https://mayurs-portfolio-ashen.vercel.app/) · [Code](https://github.com/mayurthigale2002/Mayur-s-Portfolio) |
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mayursoftmate21&show_icons=true&theme=tokyonight" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayursoftmate21&layout=compact&theme=tokyonight" alt="Top languages"/>
-</p>
 
 ---
 
